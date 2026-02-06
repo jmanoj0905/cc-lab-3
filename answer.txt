@@ -1,0 +1,7 @@
+PES2UG23CS327
+
+there is another command to delete images completely in one go.
+
+    docker system prune -a
+
+it removes all unused images (both tagged and untagged) Stopped containers Unused networks
